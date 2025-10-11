@@ -2,6 +2,6 @@
 #include <stdlib.h>
 
 int main(void){
-    printf("Hello !!!!");
+    printf("Hello !!!!\n");
     return 0;
 }
